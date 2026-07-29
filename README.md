@@ -1,7 +1,7 @@
-# PharmaDS Collective
-
 <p align="center">
-  <b>Building a Collaborative Community for Pharmaceutical Data Science & Innovation</b>
+  <img src="images/PharmaDSCollective-banner.jpg"
+  alt="PharmaDS Collective Banner"
+  width="1000">
 </p>
 
 ---
