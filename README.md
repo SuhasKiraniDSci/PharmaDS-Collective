@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/PharmaDSCollective-banner.jpg"
+  <img src="images/PharmaDSCollective-banner.png"
   alt="PharmaDS Collective Banner"
   width="1000">
 </p>
